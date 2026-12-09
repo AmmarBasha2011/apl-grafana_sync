@@ -1,20 +1,20 @@
 {
-  "name": "grafana_sync",
-  "package": "grafana-sync",
-  "version": "1.0.0",
-  "title": "مكتبة grafana_sync — مكتبة grafana_sync للغة APL للغة APL",
-  "description": "مكتبة grafana_sync للغة APL. كلمات عربية للغة APL تلف حزمة grafana_sync.",
-  "entry": "grafana_sync_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "grafana-sync"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "grafana_sync"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-grafana_sync"
+ "name": "grafana_sync",
+ "package": "grafana-sync",
+ "version": "1.0.0",
+ "title": "مكتبة grafana_sync للغة APL",
+ "description": "مكتبة grafana_sync للغة APL. كلمات عربية للغة APL تلف حزمة grafana_sync.",
+ "entry": "grafana_sync_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "grafana-sync"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "grafana_sync"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-grafana_sync"
 }
